@@ -5,4 +5,4 @@ for the Icom IC-A25N, by JV Sonoran Holdings LLC.
 
 - [Privacy Policy & Disclaimer](https://jvsonoranholdings.github.io/waylink/)
 
-Contact: jvsonoranholdings@gmail.com
+Contact: contact@jvsonoranholdings.com
